@@ -1,0 +1,24 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Toán 8 - KNTT</title></head><body>
+<nav id="tabs"><button data-v="left">Bài học</button><button data-v="mid">Nội dung</button><button data-v="right">Gia sư</button></nav>
+<button id="openL" hidden>☰ Bài học</button><button id="openR" class="on" hidden>💬 Gia sư</button>
+<div id="app" data-v="left">
+<aside id="left"><button id="hideL">‹ Ẩn</button><h1>Course Lesson List</h1><div id="status">Lesson selected: unselected</div><small>Subject: Toán 8 - KNTT</small><br><button id="reload">Reload lesson</button> <small id="note"></small><div id="list"></div></aside>
+<main id="mid"><h2>Chọn một bài để bắt đầu</h2><p>Nội dung do gia sư AI soạn theo bài bạn chọn.</p></main>
+<div id="drag"></div>
+<section id="right">
+<header><button id="new" class="on">+ Mới</button><button id="more" aria-label="Mở menu">⋮</button><button id="close" aria-label="Đóng chatbot">✕</button>
+<div id="menu" hidden><small>Bài học</small><button id="refresh">↻ Tải lại nội dung</button><small>Hội thoại</small><button id="openNote">📖 Sổ tay</button><button id="openHist">🕘 Lịch sử hội thoại</button></div></header>
+<div id="chat"></div>
+<footer><button id="text" class="on">💬 Text</button> <button id="math">∑ Math</button><div id="keys" hidden></div>
+<div><small>Chatbot có thể mắc lỗi, người dùng cần tự kiểm chứng độ tin cậy thông tin.</small></div>
+<textarea id="input" rows="2" placeholder="Nhập câu hỏi của bạn..."></textarea>
+<div class="hint">Enter là xuống hàng, chọn 'Nộp câu trả lời' để nộp đáp án.</div><div id="actions"></div></footer>
+</section></div>
+
+<div class="win" id="note_w" hidden><div class="bar"><strong>Sổ tay</strong><button data-min>–</button><button data-x>✕</button></div>
+<div class="body"><textarea id="draft" rows="3" placeholder="Nháp chữ..."></textarea><canvas id="cv" width="280" height="160"></canvas>
+<input type="color" id="color" value="#2563eb" aria-label="Màu bút"> <button id="pen">Bút</button> <button id="erase">Tẩy</button> <button id="undo">Hoàn tác</button> <button id="clear">Xóa hết</button>
+<p>Đúng: <b id="ok">0</b>, sai: <b id="bad">0</b> <button id="zero">Đặt lại</button></p><button id="review">Nhận xét điểm mạnh/yếu</button><div id="strength"></div></div></div>
+<div class="win" id="hist_w" hidden><div class="bar"><strong>Lịch sử hội thoại</strong><button data-x>✕</button></div><input id="find" placeholder="Tìm kiếm" style="width:100%"><div id="hist"></div></div>
+
+<script type="module" src="/src/main.ts"></script></body></html>

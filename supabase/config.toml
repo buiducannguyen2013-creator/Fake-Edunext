@@ -1,0 +1,5 @@
+project_id = "lvoprdyfrlsrbltnakqp"
+[auth]
+enable_anonymous_sign_ins = true
+[functions.tutor]
+verify_jwt = false
